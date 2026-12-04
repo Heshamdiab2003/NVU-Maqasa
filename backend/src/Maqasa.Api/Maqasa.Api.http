@@ -1,0 +1,15 @@
+@Maqasa.Api_HostAddress = http://localhost:5198
+
+GET {{Maqasa.Api_HostAddress}}/api/items
+Accept: application/json
+
+###
+
+POST {{Maqasa.Api_HostAddress}}/api/items
+Content-Type: application/json
+
+{
+  "name": "Barber shears",
+  "description": "Convex-edge cutting shears.",
+  "price": 64.00
+}

@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Maqasa.Api/Maqasa.Api.csproj" />
+    <Project Path="src/Maqasa.Application/Maqasa.Application.csproj" />
+    <Project Path="src/Maqasa.Domain/Maqasa.Domain.csproj" />
+    <Project Path="src/Maqasa.Infrastructure/Maqasa.Infrastructure.csproj" />
+  </Folder>
+</Solution>
